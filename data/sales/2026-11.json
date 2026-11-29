@@ -1705,5 +1705,31 @@
   "amt": 1300,
   "_at": "2026-11-29T08:10:23.590Z",
   "_by": "gokul"
+ },
+ "2026-11-29|mx1kf7bpla44": {
+  "id": "mx1kf7bpla44",
+  "date": "2026-11-29",
+  "buyer": "Gousalya",
+  "pay": "Cash",
+  "p": {
+   "good": 160,
+   "doubles": 180,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-11-28T05:07:12.068Z",
+   "_by": "gokul"
+  },
+  "good": 1,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 1,
+  "damage": 1,
+  "empty": 0,
+  "ep": 5,
+  "amt": 370,
+  "_at": "2026-11-29T08:17:26.615Z",
+  "_by": "gokul"
  }
 }
