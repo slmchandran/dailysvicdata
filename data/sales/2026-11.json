@@ -1887,5 +1887,31 @@
   "amt": 160,
   "_at": "2026-11-29T09:01:43.832Z",
   "_by": "gokul"
+ },
+ "2026-11-29|mx1matk6ot5b": {
+  "id": "mx1matk6ot5b",
+  "date": "2026-11-29",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 160,
+   "doubles": 180,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-11-28T05:07:12.068Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 2,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 360,
+  "_at": "2026-11-29T09:09:17.705Z",
+  "_by": "admin"
  }
 }
