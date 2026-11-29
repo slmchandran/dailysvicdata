@@ -446,5 +446,19 @@
   "damage": 1.5,
   "_at": "2026-11-29T06:11:02.933Z",
   "_by": "gokul"
+ },
+ "2026-11-29|Layer 3|mx1fyfry7wak": {
+  "id": "mx1fyfry7wak",
+  "date": "2026-11-29",
+  "layer": "Layer 3",
+  "name": "Venkateswara EC",
+  "vl": "Pickup",
+  "vn": "",
+  "good": 500,
+  "small": 0,
+  "dirty": 2,
+  "damage": 1,
+  "_at": "2026-11-29T06:11:34.366Z",
+  "_by": "gokul"
  }
 }
