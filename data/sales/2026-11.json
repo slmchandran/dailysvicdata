@@ -1956,14 +1956,14 @@
    "_by": "gokul"
   },
   "good": 1,
-  "doubles": 0,
+  "doubles": 1,
   "small": 0,
   "dirty": 1,
   "damage": 1,
   "empty": 0,
   "ep": 5,
-  "amt": 370,
-  "_at": "2026-11-29T09:15:29.554Z",
+  "amt": 550,
+  "_at": "2026-11-29T09:19:26.035Z",
   "_by": "admin"
  }
 }
