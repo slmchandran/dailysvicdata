@@ -465,6 +465,14 @@
    "mortality": 4,
    "_at": "2026-11-29T03:14:26.825Z",
    "_by": "admin"
+  },
+  "2026-11-28|Layer 6": {
+   "shed": "Layer 6",
+   "date": "2026-11-28",
+   "batch": "15",
+   "mortality": 2,
+   "_at": "2026-11-29T03:14:26.830Z",
+   "_by": "admin"
   }
  },
  "dispatch": {
