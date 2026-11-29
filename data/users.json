@@ -23,9 +23,10 @@
   },
   "nava": {
    "name": "nava",
-   "salt": "e3c4c82d13855384",
-   "hash": "31b25267525650abfe257a1523c12e51a091e41ecd32e5860f8dbd22be7a4705",
-   "created": "2026-11-22"
+   "salt": "d25c082d76117442",
+   "hash": "ebd0b3bef4e0b8649f29bdf87574ed8616c523dfba78ed30d98587656ee964cf",
+   "created": "2026-11-22",
+   "canPrice": false
   }
  },
  "admin": {
