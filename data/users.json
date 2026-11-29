@@ -27,13 +27,6 @@
    "hash": "ebd0b3bef4e0b8649f29bdf87574ed8616c523dfba78ed30d98587656ee964cf",
    "created": "2026-11-22",
    "canPrice": false
-  },
-  "sangeetha": {
-   "name": "sangeetha",
-   "salt": "ce8e6cb42f9cf318",
-   "hash": "c95768443b438a4e10322b388925012f0bb14881a15a06012c4f31ff49dacc67",
-   "created": "2026-11-29",
-   "canPrice": true
   }
  },
  "admin": {
