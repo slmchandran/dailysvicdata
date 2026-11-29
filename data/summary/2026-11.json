@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "updated": "2026-11-29T03:17:54.411Z",
+ "updated": "2026-11-29T03:22:22.232Z",
  "total": {
   "eggTrays": 30234,
   "dispatchTrays": 15505,
@@ -9,7 +9,7 @@
   "vehInKg": 138330,
   "vehOutKg": 15080,
   "bills": 6,
-  "sales": 68
+  "sales": 69
  },
  "days": {
   "2026-11-16": {
@@ -281,6 +281,16 @@
    "vehOutKg": 0,
    "bills": 0,
    "sales": 0
+  },
+  "2026-11-29": {
+   "eggTrays": 0,
+   "dispatchTrays": 0,
+   "deaths": 0,
+   "feedTons": 0,
+   "vehInKg": 0,
+   "vehOutKg": 0,
+   "bills": 0,
+   "sales": 1
   }
  }
 }
