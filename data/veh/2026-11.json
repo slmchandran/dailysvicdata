@@ -1,0 +1,134 @@
+{
+ "2026-11-22|mwrntru3yl2v": {
+  "id": "mwrntru3yl2v",
+  "date": "2026-11-22",
+  "number": "TN93B4856",
+  "dir": "out",
+  "material": "DDGS",
+  "weight": 1060,
+  "_at": "2026-11-22T10:14:07.550Z",
+  "_by": "gokul"
+ },
+ "2026-11-23|mwt87oyvx35c": {
+  "id": "mwt87oyvx35c",
+  "date": "2026-11-23",
+  "number": "TN28BY4838",
+  "dir": "in",
+  "material": "CONCENTRATE",
+  "weight": 5000,
+  "_at": "2026-11-23T12:17:55.892Z",
+  "_by": "gokul"
+ },
+ "2026-11-24|mwu7d4kc2em8": {
+  "id": "mwu7d4kc2em8",
+  "date": "2026-11-24",
+  "number": "TN45AR2846",
+  "dir": "in",
+  "material": "CALCITE",
+  "weight": 32000,
+  "_at": "2026-11-24T09:52:23.229Z",
+  "_by": "admin"
+ },
+ "2026-11-24|mwuf8cj1y1ko": {
+  "id": "mwuf8cj1y1ko",
+  "date": "2026-11-24",
+  "number": "TN522279",
+  "dir": "in",
+  "material": "RSEED",
+  "weight": 26400,
+  "_at": "2026-11-24T08:18:00.608Z",
+  "_by": "gokul"
+ },
+ "2026-11-24|mwuhpdt4cw8g": {
+  "id": "mwuhpdt4cw8g",
+  "date": "2026-11-24",
+  "number": "TN30CF5504",
+  "dir": "out",
+  "material": "DDGS",
+  "weight": 1950,
+  "_at": "2026-11-24T12:39:28.696Z",
+  "_by": "gokul"
+ },
+ "2026-11-24|mwuhrke5v036": {
+  "id": "mwuhrke5v036",
+  "date": "2026-11-24",
+  "number": "TN93B4856",
+  "dir": "in",
+  "material": "DORB",
+  "weight": 12000,
+  "_at": "2026-11-24T09:28:47.259Z",
+  "_by": "gokul"
+ },
+ "2026-11-24|mwui9yt5duwn": {
+  "id": "mwui9yt5duwn",
+  "date": "2026-11-24",
+  "number": "TN34AB7676",
+  "dir": "in",
+  "material": "SOYA",
+  "weight": 24980,
+  "_at": "2026-11-24T09:43:36.049Z",
+  "_by": "gokul"
+ },
+ "2026-11-25|mwvzq1cfirb3": {
+  "id": "mwvzq1cfirb3",
+  "date": "2026-11-25",
+  "number": "TN77R4987",
+  "dir": "in",
+  "material": "MAIZE",
+  "weight": 1900,
+  "_at": "2026-11-25T10:38:59.383Z",
+  "_by": "gokul"
+ },
+ "2026-11-26|mwwz2fsl532d": {
+  "id": "mwwz2fsl532d",
+  "date": "2026-11-26",
+  "number": "TN52AB7508",
+  "dir": "in",
+  "material": "DDGS",
+  "weight": 31050,
+  "_at": "2026-11-27T08:47:34.613Z",
+  "_by": "gokul"
+ },
+ "2026-11-27|mwyqe8i2eud6": {
+  "id": "mwyqe8i2eud6",
+  "date": "2026-11-27",
+  "number": "TN46AC0283",
+  "dir": "out",
+  "material": "DDGS",
+  "weight": 3070,
+  "_at": "2026-11-27T08:41:25.064Z",
+  "_by": "gokul"
+ },
+ "2026-11-26|mwyqmz1bpind": {
+  "id": "mwyqmz1bpind",
+  "date": "2026-11-26",
+  "number": "TN93B4856",
+  "dir": "out",
+  "material": "DDGS",
+  "weight": 5000,
+  "_at": "2026-11-27T08:47:34.051Z",
+  "_by": "gokul"
+ },
+ "2026-11-28|mx08if027prd": {
+  "id": "mx08if027prd",
+  "date": "2026-11-28",
+  "number": "TN30CF5504",
+  "dir": "out",
+  "material": "DDGS",
+  "weight": 4000,
+  "to": "Sarashwathi",
+  "_at": "2026-11-28T09:57:33.254Z",
+  "_by": "gokul"
+ },
+ "2026-11-28|mx08l8txjevj": {
+  "id": "mx08l8txjevj",
+  "date": "2026-11-28",
+  "number": "TN24P9068",
+  "dir": "in",
+  "material": "CONCENTRATE",
+  "weight": 5000,
+  "to": "",
+  "_at": "2026-11-28T09:59:35.108Z",
+  "_by": "gokul"
+ }
+}
