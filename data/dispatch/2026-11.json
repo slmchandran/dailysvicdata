@@ -502,5 +502,19 @@
   "damage": 3.5,
   "_at": "2026-11-29T06:19:42.202Z",
   "_by": "gokul"
+ },
+ "2026-11-29|Layer 6|mx1g9n5sftiz": {
+  "id": "mx1g9n5sftiz",
+  "date": "2026-11-29",
+  "layer": "Layer 6",
+  "name": "Venkateswara EC",
+  "vl": "Bada Dhosth",
+  "vn": "",
+  "good": 630,
+  "small": 3,
+  "dirty": 8.2,
+  "damage": 3.5,
+  "_at": "2026-11-29T06:20:17.152Z",
+  "_by": "gokul"
  }
 }
