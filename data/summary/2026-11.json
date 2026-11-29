@@ -1,10 +1,10 @@
 {
  "month": "2026-11",
- "updated": "2026-11-29T03:17:44.663Z",
+ "updated": "2026-11-29T03:17:49.596Z",
  "total": {
   "eggTrays": 30234,
   "dispatchTrays": 15505,
-  "deaths": 148,
+  "deaths": 152,
   "feedTons": 298,
   "vehInKg": 138330,
   "vehOutKg": 15080,
@@ -135,7 +135,7 @@
   "2026-11-28": {
    "eggTrays": 2470,
    "dispatchTrays": 500,
-   "deaths": 9,
+   "deaths": 13,
    "feedTons": 13,
    "vehInKg": 5000,
    "vehOutKg": 4000,
