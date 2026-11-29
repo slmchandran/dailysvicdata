@@ -33,7 +33,7 @@
    "salt": "ce8e6cb42f9cf318",
    "hash": "c95768443b438a4e10322b388925012f0bb14881a15a06012c4f31ff49dacc67",
    "created": "2026-11-29",
-   "canPrice": false
+   "canPrice": true
   }
  },
  "admin": {
