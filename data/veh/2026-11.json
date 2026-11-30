@@ -130,5 +130,16 @@
   "to": "",
   "_at": "2026-11-28T09:59:35.108Z",
   "_by": "gokul"
+ },
+ "2026-11-30|mx346qodvddw": {
+  "id": "mx346qodvddw",
+  "date": "2026-11-30",
+  "number": "TN20BZ5776",
+  "dir": "in",
+  "material": "MAIZE",
+  "weight": 12000,
+  "to": "",
+  "_at": "2026-11-30T10:18:16.629Z",
+  "_by": "gokul"
  }
 }
