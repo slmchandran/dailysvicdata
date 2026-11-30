@@ -516,5 +516,19 @@
   "damage": 3.5,
   "_at": "2026-11-29T06:20:19.097Z",
   "_by": "gokul"
+ },
+ "2026-11-30|Layer 4|mx33odgq0x1g": {
+  "id": "mx33odgq0x1g",
+  "date": "2026-11-30",
+  "layer": "Layer 4",
+  "name": "VR",
+  "vl": "Vehicle 1",
+  "vn": "",
+  "good": 3000,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "_at": "2026-11-30T10:03:21.771Z",
+  "_by": "gokul"
  }
 }
