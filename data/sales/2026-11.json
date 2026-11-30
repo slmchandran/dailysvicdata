@@ -2199,5 +2199,31 @@
   "amt": 180,
   "_at": "2026-11-30T08:35:36.591Z",
   "_by": "gokul"
+ },
+ "2026-11-30|mx30m6vv2n9a": {
+  "id": "mx30m6vv2n9a",
+  "date": "2026-11-30",
+  "buyer": "",
+  "pay": "GPay",
+  "p": {
+   "good": 160,
+   "doubles": 180,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-11-28T05:07:12.068Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 1,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 130,
+  "_at": "2026-11-30T08:38:18.835Z",
+  "_by": "gokul"
  }
 }
