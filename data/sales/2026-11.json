@@ -2225,5 +2225,31 @@
   "amt": 130,
   "_at": "2026-11-30T08:38:18.835Z",
   "_by": "gokul"
+ },
+ "2026-11-30|mx325td14rqq": {
+  "id": "mx325td14rqq",
+  "date": "2026-11-30",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 160,
+   "doubles": 180,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-11-28T05:07:12.068Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 1,
+  "damage": 8,
+  "empty": 0,
+  "ep": 5,
+  "amt": 770,
+  "_at": "2026-11-30T09:21:06.620Z",
+  "_by": "gokul"
  }
 }
