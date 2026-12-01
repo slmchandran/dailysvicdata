@@ -12,5 +12,19 @@
   "damage": 2,
   "_at": "2026-12-01T12:01:41.452Z",
   "_by": "gokul"
+ },
+ "2026-12-01|Layer 3|mx4ndc4fg1o7": {
+  "id": "mx4ndc4fg1o7",
+  "date": "2026-12-01",
+  "layer": "Layer 3",
+  "name": "VR",
+  "vl": "Vehicle 1",
+  "vn": "",
+  "good": 106,
+  "small": 0,
+  "dirty": 0,
+  "damage": 1,
+  "_at": "2026-12-01T12:02:25.311Z",
+  "_by": "gokul"
  }
 }
