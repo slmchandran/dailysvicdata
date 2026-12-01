@@ -73,8 +73,11 @@
    "initialHens": 16000,
    "cullDate": "",
    "culledHens": "",
-   "updatedAt": "2026-11-30T12:15:44.419Z",
-   "_at": "2026-11-30T12:15:44.419Z",
+   "firstEggDate": "",
+   "firstEggNote": "",
+   "firstEggImg": "",
+   "updatedAt": "2026-12-01T11:43:41.224Z",
+   "_at": "2026-12-01T11:43:41.224Z",
    "_by": "gokul"
   }
  },
