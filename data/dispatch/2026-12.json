@@ -26,5 +26,19 @@
   "damage": 1,
   "_at": "2026-12-01T12:02:25.311Z",
   "_by": "gokul"
+ },
+ "2026-12-01|Layer 5|mx4o3ts9oi9j": {
+  "id": "mx4o3ts9oi9j",
+  "date": "2026-12-01",
+  "layer": "Layer 5",
+  "name": "MALLI MART",
+  "vl": "TATA 709",
+  "vn": "TN93B4856",
+  "good": 1000,
+  "small": 1,
+  "dirty": 9.5,
+  "damage": 5,
+  "_at": "2026-12-01T12:23:01.258Z",
+  "_by": "gokul"
  }
 }
