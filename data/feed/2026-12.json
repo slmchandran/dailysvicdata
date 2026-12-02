@@ -24,9 +24,7 @@
     "name": "Layer 4",
     "tons": "2",
     "med": "",
-    "bal": "",
-    "wt": true,
-    "wtn": ""
+    "bal": ""
    },
    {
     "name": "Layer 5",
@@ -44,7 +42,9 @@
     "name": "Grower",
     "tons": "3",
     "med": "",
-    "bal": ""
+    "bal": "",
+    "wt": true,
+    "wtn": "Azithral-1.5L"
    },
    {
     "name": "Chick",
@@ -53,7 +53,7 @@
     "bal": ""
    }
   ],
-  "_at": "2026-12-02T03:48:32.972Z",
+  "_at": "2026-12-02T10:59:35.314Z",
   "_by": "gokul"
  },
  "2026-12-02": {
