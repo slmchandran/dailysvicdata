@@ -1,0 +1,8 @@
+date,customer,payment,good_normal_trays,doubles_trays,small_trays,dirty_trays,damage_trays,price_per_tray_good,price_per_tray_doubles,price_per_tray_small,price_per_tray_dirty,price_per_tray_damage,empty_trays,price_per_empty_tray,amount,modified_by,modified_at
+2026-12-01,,Cash,0,1,0,0,0,160,180,110,130,80,4,5,200,admin,2026-12-01T04:55:01.617Z
+2026-12-01,,GPay,0,0,0,0,8,160,180,110,130,80,0,5,640,gokul,2026-12-01T08:37:20.991Z
+2026-12-01,,Cash,2,0,0,0,0,160,180,110,130,80,0,5,320,gokul,2026-12-01T08:38:27.615Z
+2026-12-01,,GPay,0,0,0,2,1,160,180,110,130,80,0,5,340,gokul,2026-12-01T10:09:10.202Z
+2026-12-01,,Cash,1,0,0,0,0,160,180,110,130,80,0,5,160,gokul,2026-12-01T10:09:23.219Z
+2026-12-01,,Cash,0,0,0,0,1,160,180,110,130,80,0,5,80,gokul,2026-12-01T10:52:42.837Z
+2026-12-01,Nithiya,Cash,1,0,0,0,0,160,180,110,130,80,0,5,160,gokul,2026-12-01T08:36:17.710Z
