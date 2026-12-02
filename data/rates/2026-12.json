@@ -7,5 +7,12 @@
   "_by": "admin",
   "nepa": 5,
   "nepaSrc": "auto"
+ },
+ "2026-12-02": {
+  "date": "2026-12-02",
+  "nepa": 5,
+  "nepaSrc": "auto",
+  "_at": "2026-12-02T02:11:14.037Z",
+  "_by": "admin"
  }
 }
