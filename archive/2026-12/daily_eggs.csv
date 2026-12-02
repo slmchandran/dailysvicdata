@@ -1,0 +1,7 @@
+date,layer,size,egg_stock,new_eggs,new_eggs_in_stock,closing,modified_by,modified_at
+2026-12-01,Layer 1,Big size,87,392,Yes,479,gokul,2026-12-01T12:54:38.005Z
+2026-12-01,Layer 2,Big size,557,410,Yes,967,gokul,2026-12-01T12:54:38.016Z
+2026-12-01,Layer 3,Big size,1423,467,Yes,1890,gokul,2026-12-01T12:54:38.025Z
+2026-12-01,Layer 4,Export,1,489,No,1,gokul,2026-12-01T12:54:38.033Z
+2026-12-01,Layer 5,Big size,410,325,Yes,735,gokul,2026-12-01T12:54:38.042Z
+2026-12-01,Layer 6,Big size,47,369,Yes,416,gokul,2026-12-01T12:54:38.049Z
