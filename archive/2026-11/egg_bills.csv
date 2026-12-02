@@ -1,4 +1,6 @@
 bill_no,date,customer,address,phone,vehicle,big_trays,medium_trays,small_trays,total_eggs,total_amount,modified_by,modified_at
 302,2026-11-23,VR,Rasipuram,8870492510,Tn 28 BD 6094,,800,,24000,,admin,2026-11-23T16:09:55.233Z
 303,2026-11-23,VR,Rasipuram,8870492510,Tn 28 BD 6094,,800,,24000,,admin,2026-11-25T15:45:57.153Z
-304,2026-11-26,OhmSakthi EC,,,,250,,,7500,,gokul,2026-11-26T12:19:11.006Z
+306,2026-11-25,VR (Sakthi Erivan),Rasipuram,8870492510,,,1090,,32700,0,admin,2026-11-30T12:18:57.646Z
+304,2026-11-30,VR,Rasipuram,8870492510,,3000,,,90000,,gokul,2026-11-30T10:05:28.219Z
+305,2026-11-30,Rasi foods,Namakkal,7200210100,Tn28af1973,,3000,,90000,0,gokul,2026-11-30T10:09:05.678Z
