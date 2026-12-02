@@ -10,21 +10,23 @@
    },
    {
     "name": "Layer 2",
-    "tons": "3",
+    "tons": "2",
     "med": "",
     "bal": ""
    },
    {
     "name": "Layer 3",
-    "tons": "4",
+    "tons": "2",
     "med": "",
     "bal": ""
    },
    {
     "name": "Layer 4",
-    "tons": "3",
+    "tons": "2",
     "med": "",
-    "bal": ""
+    "bal": "",
+    "wt": true,
+    "wtn": ""
    },
    {
     "name": "Layer 5",
@@ -51,7 +53,7 @@
     "bal": ""
    }
   ],
-  "_at": "2026-12-01T05:51:37.465Z",
+  "_at": "2026-12-02T03:48:32.972Z",
   "_by": "gokul"
  }
 }
