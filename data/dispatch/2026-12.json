@@ -166,5 +166,19 @@
   "damage": 0,
   "_at": "2026-12-02T14:01:53.793Z",
   "_by": "gokul"
+ },
+ "2026-12-03|Layer 2|mx7ei29o1pd4": {
+  "id": "mx7ei29o1pd4",
+  "date": "2026-12-03",
+  "layer": "Layer 2",
+  "name": "NP Egg Centre",
+  "vl": "TATA ACE",
+  "vn": "TN77U6095",
+  "good": 300,
+  "small": 1,
+  "dirty": 2,
+  "damage": 1,
+  "_at": "2026-12-03T10:17:27.804Z",
+  "_by": "gokul"
  }
 }
