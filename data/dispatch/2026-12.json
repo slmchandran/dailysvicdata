@@ -180,5 +180,19 @@
   "damage": 1,
   "_at": "2026-12-03T10:17:31.991Z",
   "_by": "gokul"
+ },
+ "2026-12-03|Layer 5|mx7hxje1ud4w": {
+  "id": "mx7hxje1ud4w",
+  "date": "2026-12-03",
+  "layer": "Layer 5",
+  "name": "OhmSakthi EC",
+  "vl": "TATA ACE BATTERY",
+  "vn": "",
+  "good": 500,
+  "small": 4,
+  "dirty": 2,
+  "damage": 1.5,
+  "_at": "2026-12-03T11:53:28.681Z",
+  "_by": "gokul"
  }
 }
