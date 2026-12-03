@@ -42,5 +42,16 @@
   "to": "",
   "_at": "2026-12-02T09:18:16.044Z",
   "_by": "gokul"
+ },
+ "2026-12-03|mx7eg6jdqsp0": {
+  "id": "mx7eg6jdqsp0",
+  "date": "2026-12-03",
+  "number": "TN77W9787",
+  "dir": "out",
+  "material": "RSEED",
+  "weight": 5000,
+  "to": "Paithur",
+  "_at": "2026-12-03T10:17:00.102Z",
+  "_by": "gokul"
  }
 }
