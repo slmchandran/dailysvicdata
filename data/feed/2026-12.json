@@ -112,5 +112,60 @@
   ],
   "_at": "2026-12-02T10:59:53.245Z",
   "_by": "gokul"
+ },
+ "2026-12-03": {
+  "date": "2026-12-03",
+  "rows": [
+   {
+    "name": "Layer 1",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 2",
+    "tons": "3",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 3",
+    "tons": "3",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 4",
+    "tons": "3",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 5",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 6",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Grower",
+    "tons": "3",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Chick",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   }
+  ],
+  "_at": "2026-12-03T05:17:12.668Z",
+  "_by": "gokul"
  }
 }
