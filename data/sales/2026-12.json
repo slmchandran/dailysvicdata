@@ -631,7 +631,7 @@
  "2026-12-04|mx8pvn23zei0": {
   "id": "mx8pvn23zei0",
   "date": "2026-12-04",
-  "buyer": "1/2 Labor",
+  "buyer": "1/2 Labor who works with kosalya",
   "pay": "Cash",
   "p": {
    "good": 160,
@@ -651,7 +651,7 @@
   "empty": 0,
   "ep": 5,
   "amt": 80,
-  "_at": "2026-12-04T08:23:57.079Z",
+  "_at": "2026-12-04T08:24:08.213Z",
   "_by": "admin"
  }
 }
