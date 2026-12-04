@@ -835,5 +835,31 @@
   "amt": 400,
   "_at": "2026-12-04T09:46:25.406Z",
   "_by": "gokul"
+ },
+ "2026-12-04|mx8t1msb1pam": {
+  "id": "mx8t1msb1pam",
+  "date": "2026-12-04",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 160,
+   "doubles": 180,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-11-28T05:07:12.068Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 2,
+  "small": 0,
+  "dirty": 0,
+  "damage": 6,
+  "empty": 0,
+  "ep": 5,
+  "amt": 840,
+  "_at": "2026-12-04T09:52:27.389Z",
+  "_by": "gokul"
  }
 }
