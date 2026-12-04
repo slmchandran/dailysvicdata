@@ -208,5 +208,19 @@
   "damage": 1,
   "_at": "2026-12-03T11:58:20.616Z",
   "_by": "gokul"
+ },
+ "2026-12-04|Layer 2|mx8qjyl1d06s": {
+  "id": "mx8qjyl1d06s",
+  "date": "2026-12-04",
+  "layer": "Layer 2",
+  "name": "MALLI MART",
+  "vl": "TATA 709",
+  "vn": "TN93B4856",
+  "good": 1000,
+  "small": 0,
+  "dirty": 10,
+  "damage": 1,
+  "_at": "2026-12-04T08:42:37.909Z",
+  "_by": "gokul"
  }
 }
