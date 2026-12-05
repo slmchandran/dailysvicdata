@@ -996,5 +996,31 @@
   "bal": 12860,
   "_at": "2026-12-04T12:55:37.753Z",
   "_by": "gokul"
+ },
+ "2026-12-05|mxa7xb7hiltb": {
+  "id": "mxa7xb7hiltb",
+  "date": "2026-12-05",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 160,
+   "doubles": 180,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-11-28T05:07:12.068Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 6,
+  "empty": 0,
+  "ep": 5,
+  "amt": 480,
+  "_at": "2026-12-05T09:36:46.214Z",
+  "_by": "gokul"
  }
 }
