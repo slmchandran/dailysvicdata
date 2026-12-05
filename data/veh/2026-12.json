@@ -53,5 +53,16 @@
   "to": "Paithur",
   "_at": "2026-12-03T10:17:02.001Z",
   "_by": "gokul"
+ },
+ "2026-12-05|mxab98dnc4d9": {
+  "id": "mxab98dnc4d9",
+  "date": "2026-12-05",
+  "number": "TN77W4948",
+  "dir": "out",
+  "material": "RSEED",
+  "weight": 3500,
+  "to": "",
+  "_at": "2026-12-05T11:10:27.558Z",
+  "_by": "gokul"
  }
 }
