@@ -286,11 +286,11 @@
   "name": "OhmSakthi EC",
   "vl": "TATA ACE BATTERY",
   "vn": "",
-  "good": 200,
+  "good": 210,
   "small": 2,
   "dirty": 1,
   "damage": 1,
-  "_at": "2026-12-05T12:28:13.163Z",
+  "_at": "2026-12-05T12:32:27.434Z",
   "_by": "gokul"
  }
 }
