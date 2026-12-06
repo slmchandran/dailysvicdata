@@ -292,5 +292,19 @@
   "damage": 1,
   "_at": "2026-12-05T12:32:28.977Z",
   "_by": "gokul"
+ },
+ "2026-12-06|Layer 4|mxbjxz7clbdz": {
+  "id": "mxbjxz7clbdz",
+  "date": "2026-12-06",
+  "layer": "Layer 4",
+  "name": "VSTP,Thalaivasal",
+  "vl": "TN77P7778",
+  "vn": "TN77P7778",
+  "good": 1450,
+  "small": 2,
+  "dirty": 2,
+  "damage": 2,
+  "_at": "2026-12-06T08:00:53.112Z",
+  "_by": "gokul"
  }
 }
