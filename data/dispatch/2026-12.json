@@ -306,5 +306,19 @@
   "damage": 2,
   "_at": "2026-12-06T08:00:54.927Z",
   "_by": "gokul"
+ },
+ "2026-12-06|Layer 3|mxblrt732wrp": {
+  "id": "mxblrt732wrp",
+  "date": "2026-12-06",
+  "layer": "Layer 3",
+  "name": "VSTP,Thalaivasal",
+  "vl": "TN77P7778",
+  "vn": "TN77P7778",
+  "good": 150,
+  "small": 0,
+  "dirty": 1,
+  "damage": 0,
+  "_at": "2026-12-06T08:52:04.624Z",
+  "_by": "gokul"
  }
 }
