@@ -1438,5 +1438,31 @@
   "amt": 600,
   "_at": "2026-12-06T09:56:01.160Z",
   "_by": "gokul"
+ },
+ "2026-12-06|mxbo22fvfaki": {
+  "id": "mxbo22fvfaki",
+  "date": "2026-12-06",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 1,
+  "dirty": 0,
+  "damage": 1,
+  "empty": 0,
+  "ep": 5,
+  "amt": 190,
+  "_at": "2026-12-06T09:56:10.020Z",
+  "_by": "gokul"
  }
 }
