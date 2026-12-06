@@ -418,5 +418,19 @@
   "damage": 1,
   "_at": "2026-12-06T13:45:19.435Z",
   "_by": "gokul"
+ },
+ "2026-12-06|Layer 5|mxbwb30n66xm": {
+  "id": "mxbwb30n66xm",
+  "date": "2026-12-06",
+  "layer": "Layer 5",
+  "name": "Venkateswara EC",
+  "vl": "Pickup",
+  "vn": "TN32AT6567",
+  "good": 700,
+  "small": 3,
+  "dirty": 3.5,
+  "damage": 3.5,
+  "_at": "2026-12-06T13:46:59.975Z",
+  "_by": "gokul"
  }
 }
