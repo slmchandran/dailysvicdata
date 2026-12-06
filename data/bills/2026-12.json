@@ -33,29 +33,30 @@
   "id": "309",
   "no": "309",
   "date": "2026-12-06",
-  "name": "VSTP,Thalaivasal",
-  "vl": "TN77P7778",
-  "a1": "",
+  "name": "VSTP",
+  "a1": "Thalaivasal",
   "a2": "",
   "a3": "",
-  "phone": "",
+  "phone": "6382049302",
   "veh": "TN77P7778",
   "w": [
    "",
-   "",
+   "Export",
    ""
   ],
   "t": [
-   "1600",
-   "",
+   "150",
+   "1450",
    ""
   ],
   "eggs": 48000,
   "trays": 1600,
-  "total": "",
+  "total": "2,50,000",
   "auto": true,
-  "pend": true,
-  "_at": "2026-12-06T09:02:16.233Z",
-  "_by": "gokul"
+  "pend": false,
+  "vl": "TN77P7778",
+  "_at": "2026-12-06T09:06:12.663Z",
+  "_by": "gokul",
+  "hasSig": "png"
  }
 }
