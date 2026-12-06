@@ -64,5 +64,16 @@
   "to": "",
   "_at": "2026-12-05T11:10:28.797Z",
   "_by": "gokul"
+ },
+ "2026-12-06|mxbby1kyc1no": {
+  "id": "mxbby1kyc1no",
+  "date": "2026-12-06",
+  "number": "TN46ACO283",
+  "dir": "out",
+  "material": "RSEED",
+  "weight": 3000,
+  "to": "Kuru panna",
+  "_at": "2026-12-06T04:18:12.362Z",
+  "_by": "gokul"
  }
 }
