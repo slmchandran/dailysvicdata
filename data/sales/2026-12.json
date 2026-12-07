@@ -1859,5 +1859,36 @@
   "amt": 170,
   "_at": "2026-12-07T10:53:41.120Z",
   "_by": "gokul"
+ },
+ "2026-12-07|gokul": {
+  "id": "gokul",
+  "date": "2026-12-07",
+  "buyer": "Gokul",
+  "acct": 1,
+  "pay": "Credit",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "empty": 0,
+  "ep": 5,
+  "paid": 0,
+  "prev": 0,
+  "ov": 0,
+  "good": 5,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 6,
+  "damage": 0,
+  "amt": 1630,
+  "bal": 1630,
+  "_at": "2026-12-07T13:01:33.224Z",
+  "_by": "gokul"
  }
 }
