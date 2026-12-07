@@ -86,5 +86,16 @@
   "to": "",
   "_at": "2026-12-06T04:23:25.335Z",
   "_by": "gokul"
+ },
+ "2026-12-07|mxcs57xp78lu": {
+  "id": "mxcs57xp78lu",
+  "date": "2026-12-07",
+  "number": "TN77W4948",
+  "dir": "out",
+  "material": "DDGS",
+  "weight": 3000,
+  "to": "Paithur",
+  "_at": "2026-12-07T04:39:36.153Z",
+  "_by": "gokul"
  }
 }
