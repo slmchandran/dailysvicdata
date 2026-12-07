@@ -1625,5 +1625,31 @@
   "bal": 0,
   "_at": "2026-12-06T12:34:40.015Z",
   "_by": "gokul"
+ },
+ "2026-12-07|mxd438xv8i2t": {
+  "id": "mxd438xv8i2t",
+  "date": "2026-12-07",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 5,
+  "empty": 0,
+  "ep": 5,
+  "amt": 400,
+  "_at": "2026-12-07T10:12:45.762Z",
+  "_by": "gokul"
  }
 }
