@@ -2072,5 +2072,31 @@
   "amt": 320,
   "_at": "2026-12-08T10:10:59.888Z",
   "_by": "gokul"
+ },
+ "2026-12-08|mxeovkyyj52u": {
+  "id": "mxeovkyyj52u",
+  "date": "2026-12-08",
+  "buyer": "Gokul",
+  "pay": "Cash",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 5,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 1,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 980,
+  "_at": "2026-12-08T12:42:31.517Z",
+  "_by": "gokul"
  }
 }
