@@ -2020,5 +2020,31 @@
   "amt": 400,
   "_at": "2026-12-08T08:36:29.582Z",
   "_by": "gokul"
+ },
+ "2026-12-08|mxejgjyoswpf": {
+  "id": "mxejgjyoswpf",
+  "date": "2026-12-08",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 1,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 190,
+  "_at": "2026-12-08T10:10:44.278Z",
+  "_by": "gokul"
  }
 }
