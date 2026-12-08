@@ -1994,5 +1994,31 @@
   "amt": 530,
   "_at": "2026-12-08T08:30:46.336Z",
   "_by": "gokul"
+ },
+ "2026-12-08|mxeg3ey28x78": {
+  "id": "mxeg3ey28x78",
+  "date": "2026-12-08",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 5,
+  "empty": 0,
+  "ep": 5,
+  "amt": 400,
+  "_at": "2026-12-08T08:36:29.582Z",
+  "_by": "gokul"
  }
 }
