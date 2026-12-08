@@ -97,5 +97,16 @@
   "to": "Paithur",
   "_at": "2026-12-07T15:33:53.751Z",
   "_by": "admin"
+ },
+ "2026-12-08|mxe9bu58xfta": {
+  "id": "mxe9bu58xfta",
+  "date": "2026-12-08",
+  "number": "TN88F0168",
+  "dir": "in",
+  "material": "MEDICINES",
+  "weight": 65,
+  "to": "",
+  "_at": "2026-12-08T05:28:00.300Z",
+  "_by": "gokul"
  }
 }
