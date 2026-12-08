@@ -1942,5 +1942,31 @@
   "amt": 90,
   "_at": "2026-12-08T08:28:27.492Z",
   "_by": "gokul"
+ },
+ "2026-12-08|mxeft7665ou9": {
+  "id": "mxeft7665ou9",
+  "date": "2026-12-08",
+  "buyer": "Latha",
+  "pay": "Cash",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 1,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 130,
+  "_at": "2026-12-08T08:28:40.505Z",
+  "_by": "gokul"
  }
 }
