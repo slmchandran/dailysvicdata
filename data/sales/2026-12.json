@@ -2363,5 +2363,31 @@
   "amt": 680,
   "_at": "2026-12-09T09:44:42.664Z",
   "_by": "gokul"
+ },
+ "2026-12-09|mxfze98mw15a": {
+  "id": "mxfze98mw15a",
+  "date": "2026-12-09",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 2,
+  "empty": 2,
+  "ep": 5,
+  "amt": 170,
+  "_at": "2026-12-09T10:24:39.264Z",
+  "_by": "gokul"
  }
 }
