@@ -502,5 +502,19 @@
   "damage": 3.5,
   "_at": "2026-12-08T11:20:14.381Z",
   "_by": "gokul"
+ },
+ "2026-12-09|Layer 1|mxfkeow25syn": {
+  "id": "mxfkeow25syn",
+  "date": "2026-12-09",
+  "layer": "Layer 1",
+  "name": "OhmSakthi EC",
+  "vl": "TATA ACE",
+  "vn": "",
+  "good": 0,
+  "small": 20,
+  "dirty": 15,
+  "damage": 15,
+  "_at": "2026-12-09T03:24:57.602Z",
+  "_by": "admin"
  }
 }
