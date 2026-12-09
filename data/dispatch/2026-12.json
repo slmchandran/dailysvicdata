@@ -530,5 +530,19 @@
   "damage": 2,
   "_at": "2026-12-09T06:35:25.772Z",
   "_by": "gokul"
+ },
+ "2026-12-09|Layer 2|mxfr80r6m191": {
+  "id": "mxfr80r6m191",
+  "date": "2026-12-09",
+  "layer": "Layer 2",
+  "name": "Vengatesh vara",
+  "vl": "TN28AC7430",
+  "vn": "TN28AC7430",
+  "good": 500,
+  "small": 2,
+  "dirty": 2.5,
+  "damage": 1.5,
+  "_at": "2026-12-09T06:35:43.698Z",
+  "_by": "gokul"
  }
 }
