@@ -108,5 +108,16 @@
   "to": "",
   "_at": "2026-12-08T05:28:00.300Z",
   "_by": "gokul"
+ },
+ "2026-12-09|mxfowywtf6gf": {
+  "id": "mxfowywtf6gf",
+  "date": "2026-12-09",
+  "number": "TN93B4856",
+  "dir": "out",
+  "material": "SALT",
+  "weight": 2050,
+  "to": "LRS",
+  "_at": "2026-12-09T05:32:21.520Z",
+  "_by": "admin"
  }
 }
