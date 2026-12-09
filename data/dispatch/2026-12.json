@@ -510,11 +510,11 @@
   "name": "OhmSakthi EC",
   "vl": "TATA ACE",
   "vn": "",
-  "good": 0,
+  "good": 15,
   "small": 20,
   "dirty": 15,
-  "damage": 15,
-  "_at": "2026-12-09T03:25:08.904Z",
+  "damage": 0,
+  "_at": "2026-12-09T03:25:43.759Z",
   "_by": "admin"
  }
 }
