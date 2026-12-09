@@ -558,5 +558,19 @@
   "damage": 2.5,
   "_at": "2026-12-09T07:56:10.750Z",
   "_by": "gokul"
+ },
+ "2026-12-09|Layer 3|mxfuebfzrsvj": {
+  "id": "mxfuebfzrsvj",
+  "date": "2026-12-09",
+  "layer": "Layer 3",
+  "name": "Venkateswara EC",
+  "vl": "Bada Dhosth",
+  "vn": "",
+  "good": 210,
+  "small": 0.5,
+  "dirty": 1,
+  "damage": 0.5,
+  "_at": "2026-12-09T08:04:36.336Z",
+  "_by": "gokul"
  }
 }
