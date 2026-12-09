@@ -600,5 +600,19 @@
   "damage": 5,
   "_at": "2026-12-09T08:07:16.535Z",
   "_by": "gokul"
+ },
+ "2026-12-09|Layer 4|mxfyxdkbrr3z": {
+  "id": "mxfyxdkbrr3z",
+  "date": "2026-12-09",
+  "layer": "Layer 4",
+  "name": "VSTP",
+  "vl": "TN77P7778",
+  "vn": "TN77P7778",
+  "good": 1600,
+  "small": 2,
+  "dirty": 4,
+  "damage": 2,
+  "_at": "2026-12-09T10:11:24.011Z",
+  "_by": "gokul"
  }
 }
