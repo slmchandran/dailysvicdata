@@ -2129,5 +2129,31 @@
   "bal": 2610,
   "_at": "2026-12-08T13:23:19.963Z",
   "_by": "gokul"
+ },
+ "2026-12-09|mxfvicznt4n3": {
+  "id": "mxfvicznt4n3",
+  "date": "2026-12-09",
+  "buyer": "",
+  "pay": "GPay",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 4,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 680,
+  "_at": "2026-12-09T08:35:53.117Z",
+  "_by": "gokul"
  }
 }
