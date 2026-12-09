@@ -2207,5 +2207,31 @@
   "amt": 260,
   "_at": "2026-12-09T09:16:57.150Z",
   "_by": "gokul"
+ },
+ "2026-12-09|mxfx0ddr7dhz": {
+  "id": "mxfx0ddr7dhz",
+  "date": "2026-12-09",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 2,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "empty": 2,
+  "ep": 5,
+  "amt": 350,
+  "_at": "2026-12-09T09:18:30.078Z",
+  "_by": "gokul"
  }
 }
