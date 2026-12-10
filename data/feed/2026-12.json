@@ -497,5 +497,60 @@
   ],
   "_at": "2026-12-09T08:19:48.040Z",
   "_by": "gokul"
+ },
+ "2026-12-10": {
+  "date": "2026-12-10",
+  "rows": [
+   {
+    "name": "Layer 1",
+    "tons": "3",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 2",
+    "tons": "2",
+    "med": "Vetmulin: 2kg, NUBachelor :1kg,4ton",
+    "bal": ""
+   },
+   {
+    "name": "Layer 3",
+    "tons": "2",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 4",
+    "tons": "1",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 5",
+    "tons": "3",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 6",
+    "tons": "3",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Grower",
+    "tons": "1",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Chick",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   }
+  ],
+  "_at": "2026-12-10T05:02:28.955Z",
+  "_by": "gokul"
  }
 }
