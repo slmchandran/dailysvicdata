@@ -157,7 +157,7 @@
   "id": "mxgygvpjrv4l",
   "date": "2026-12-10",
   "number": "TN93B4856",
-  "dir": "in",
+  "dir": "out",
   "items": [
    {
     "material": "SOYA",
@@ -171,7 +171,7 @@
   "material": "SOYA + DDGS",
   "weight": 7100,
   "to": "",
-  "_at": "2026-12-10T04:49:58.319Z",
-  "_by": "admin"
+  "_at": "2026-12-10T08:22:10.901Z",
+  "_by": "gokul"
  }
 }
