@@ -422,13 +422,13 @@
   "cfg": {
    "prices": {
     "sf": 41.2,
-    "dorb": 22,
+    "dorb": 20,
     "fish": 43.5,
     "ddgs": 45.7,
     "soya": 67.5,
     "rseed": 35.35,
     "gn": 49,
-    "maize": 31.5,
+    "maize": 31,
     "rice": 27.5,
     "stone": 5.5,
     "calc": 5.3,
@@ -440,8 +440,7 @@
     "enz": 730,
     "dlm": 284,
     "lys": 154,
-    "salc": 153,
-    "amxh2zhxmfm": 460
+    "salc": 153
    },
    "q": {
     "dev": {
@@ -454,7 +453,7 @@
      "gn": 35,
      "maize": 300,
      "rice": 250,
-     "stone": 25,
+     "stone": 30,
      "calc": 22,
      "salt": 3,
      "sbc": 0,
@@ -464,8 +463,7 @@
      "enz": 0.15,
      "dlm": 1,
      "lys": 1,
-     "salc": 2,
-     "amxh2zhxmfm": 0.15
+     "salc": 2
     },
     "p1": {
      "sf": 60,
@@ -481,14 +479,13 @@
      "calc": 20,
      "salt": 3,
      "sbc": 0,
-     "dcp": 7,
+     "dcp": 8,
      "lg": 5,
      "gl": 0,
      "enz": 0.15,
      "dlm": 1,
      "lys": 1,
-     "salc": 2,
-     "amxh2zhxmfm": 0.15
+     "salc": 2
     },
     "p2": {
      "sf": 60,
@@ -510,8 +507,7 @@
      "enz": 0.15,
      "dlm": 1,
      "lys": 1,
-     "salc": 2,
-     "amxh2zhxmfm": 0
+     "salc": 2
     },
     "p3": {
      "sf": 60,
@@ -533,8 +529,7 @@
      "enz": 0.15,
      "dlm": 1,
      "lys": 1,
-     "salc": 2,
-     "amxh2zhxmfm": 0
+     "salc": 2
     }
    },
    "asg": {
@@ -547,125 +542,7 @@
     "Grower": "dev",
     "Chick": "dev"
    },
-   "items": {
-    "mat": [
-     {
-      "k": "sf",
-      "n": "SF/Concentrate",
-      "p": 38
-     },
-     {
-      "k": "dorb",
-      "n": "DORB",
-      "p": 20
-     },
-     {
-      "k": "fish",
-      "n": "FISH MEAL",
-      "p": 43.5
-     },
-     {
-      "k": "ddgs",
-      "n": "DDGS",
-      "p": 40
-     },
-     {
-      "k": "soya",
-      "n": "SOYA",
-      "p": 68.8
-     },
-     {
-      "k": "rseed",
-      "n": "RSEED",
-      "p": 35.35
-     },
-     {
-      "k": "gn",
-      "n": "GN",
-      "p": 49
-     },
-     {
-      "k": "maize",
-      "n": "Maize",
-      "p": 29.77
-     },
-     {
-      "k": "rice",
-      "n": "Broken rice",
-      "p": 27.5
-     },
-     {
-      "k": "stone",
-      "n": "Stone",
-      "p": 5.5
-     },
-     {
-      "k": "calc",
-      "n": "Calcite Powder",
-      "p": 5.3
-     },
-     {
-      "k": "salt",
-      "n": "SALT",
-      "p": 6
-     },
-     {
-      "k": "sbc",
-      "n": "SBC",
-      "p": 0
-     },
-     {
-      "k": "dcp",
-      "n": "DCP",
-      "p": 82
-     }
-    ],
-    "add": [
-     {
-      "k": "lg",
-      "n": "KEPREX LG",
-      "p": 180,
-      "flat": 0
-     },
-     {
-      "k": "gl",
-      "n": "KEPREX GL",
-      "p": 141.12,
-      "flat": 0
-     },
-     {
-      "k": "enz",
-      "n": "ENZIME (ECONASE QB Layer)",
-      "p": 730,
-      "flat": 0
-     },
-     {
-      "k": "dlm",
-      "n": "DLM",
-      "p": 258,
-      "flat": 0
-     },
-     {
-      "k": "lys",
-      "n": "LYSINE",
-      "p": 160,
-      "flat": 0
-     },
-     {
-      "k": "salc",
-      "n": "SALCURB",
-      "p": 145,
-      "flat": 1
-     },
-     {
-      "k": "amxh2zhxmfm",
-      "n": "AVITROL D(D3)",
-      "p": 0
-     }
-    ]
-   },
-   "gone": {},
-   "_at": "2026-12-10T05:02:02.188Z",
+   "_at": "2026-12-10T05:29:25.105Z",
    "_by": "admin"
   },
   "h20261130053231196": {
