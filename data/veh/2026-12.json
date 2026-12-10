@@ -169,10 +169,20 @@
   "date": "2026-12-10",
   "number": "TN93B4856",
   "dir": "in",
-  "material": "SOYA",
-  "weight": 5000,
+  "items": [
+   {
+    "material": "SOYA",
+    "weight": 5100
+   },
+   {
+    "material": "DDGS",
+    "weight": 2000
+   }
+  ],
+  "material": "SOYA + DDGS",
+  "weight": 7100,
   "to": "",
-  "_at": "2026-12-10T02:47:34.273Z",
+  "_at": "2026-12-10T04:49:58.319Z",
   "_by": "admin"
  }
 }
