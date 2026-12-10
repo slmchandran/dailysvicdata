@@ -670,5 +670,19 @@
   "damage": 1,
   "_at": "2026-12-10T12:12:58.151Z",
   "_by": "gokul"
+ },
+ "2026-12-10|Layer 5|mxhjz9rwd5uu": {
+  "id": "mxhjz9rwd5uu",
+  "date": "2026-12-10",
+  "layer": "Layer 5",
+  "name": "VR",
+  "vl": "Vehicle 1",
+  "vn": "",
+  "good": 850,
+  "small": 0,
+  "dirty": 2,
+  "damage": 2,
+  "_at": "2026-12-10T12:48:30.524Z",
+  "_by": "gokul"
  }
 }
