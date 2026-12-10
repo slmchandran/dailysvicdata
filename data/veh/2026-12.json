@@ -173,5 +173,22 @@
   "to": "",
   "_at": "2026-12-10T08:22:22.265Z",
   "_by": "gokul"
+ },
+ "2026-12-10|mxhmx8nt6iel": {
+  "id": "mxhmx8nt6iel",
+  "date": "2026-12-10",
+  "number": "TN30CF5504",
+  "dir": "out",
+  "items": [
+   {
+    "material": "DDGS",
+    "weight": 1000
+   }
+  ],
+  "material": "DDGS",
+  "weight": 1000,
+  "to": "Sarashvathi",
+  "_at": "2026-12-10T14:13:19.805Z",
+  "_by": "gokul"
  }
 }
