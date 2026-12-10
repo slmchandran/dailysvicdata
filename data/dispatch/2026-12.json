@@ -656,5 +656,19 @@
   "damage": 1.5,
   "_at": "2026-12-10T12:12:47.221Z",
   "_by": "gokul"
+ },
+ "2026-12-10|Layer 6|mxhipkfanjgg": {
+  "id": "mxhipkfanjgg",
+  "date": "2026-12-10",
+  "layer": "Layer 6",
+  "name": "OhmSakthi EC",
+  "vl": "TATA ACE",
+  "vn": "",
+  "good": 320,
+  "small": 0,
+  "dirty": 1,
+  "damage": 1,
+  "_at": "2026-12-10T12:12:58.151Z",
+  "_by": "gokul"
  }
 }
