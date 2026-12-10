@@ -141,5 +141,16 @@
   "to": "",
   "_at": "2026-12-09T13:10:47.129Z",
   "_by": "gokul"
+ },
+ "2026-12-10|mxgyeyi3sbo1": {
+  "id": "mxgyeyi3sbo1",
+  "date": "2026-12-10",
+  "number": "TN 52 AC4533",
+  "dir": "in",
+  "material": "DDGS",
+  "weight": 35000,
+  "to": "",
+  "_at": "2026-12-10T02:45:46.859Z",
+  "_by": "admin"
  }
 }
