@@ -552,5 +552,60 @@
   ],
   "_at": "2026-12-11T05:11:46.237Z",
   "_by": "gokul"
+ },
+ "2026-12-11": {
+  "date": "2026-12-11",
+  "rows": [
+   {
+    "name": "Layer 1",
+    "tons": "1",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 2",
+    "tons": "3",
+    "med": "Vetmulin: 2kg, NUBCHLORAN :1kg,7ton",
+    "bal": ""
+   },
+   {
+    "name": "Layer 3",
+    "tons": "3",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 4",
+    "tons": "3",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 5",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 6",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Grower",
+    "tons": "3",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Chick",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   }
+  ],
+  "_at": "2026-12-11T05:12:38.666Z",
+  "_by": "gokul"
  }
 }
