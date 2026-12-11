@@ -648,5 +648,15 @@
   "size": "Big size",
   "_at": "2026-12-11T13:21:41.763Z",
   "_by": "gokul"
+ },
+ "2026-12-11|Layer 2": {
+  "date": "2026-12-11",
+  "layer": "Layer 2",
+  "ins": true,
+  "es": 249,
+  "ne": 402,
+  "size": "Big size",
+  "_at": "2026-12-11T13:22:52.520Z",
+  "_by": "gokul"
  }
 }
