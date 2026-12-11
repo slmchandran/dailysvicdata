@@ -190,5 +190,22 @@
   "to": "Sarashvathi",
   "_at": "2026-12-10T14:13:19.805Z",
   "_by": "gokul"
+ },
+ "2026-12-11|mximl14dlq0u": {
+  "id": "mximl14dlq0u",
+  "date": "2026-12-11",
+  "number": "TN93B4856",
+  "dir": "in",
+  "items": [
+   {
+    "material": "DORB",
+    "weight": 6330
+   }
+  ],
+  "material": "DORB",
+  "weight": 6330,
+  "to": "",
+  "_at": "2026-12-11T06:50:09.325Z",
+  "_by": "admin"
  }
 }
