@@ -712,5 +712,19 @@
   "damage": 0,
   "_at": "2026-12-11T08:57:02.650Z",
   "_by": "gokul"
+ },
+ "2026-12-11|Layer 3|mxir62qcw980": {
+  "id": "mxir62qcw980",
+  "date": "2026-12-11",
+  "layer": "Layer 3",
+  "name": "MALLI MART",
+  "vl": "TATA 709",
+  "vn": "TN93B4856",
+  "good": 950,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "_at": "2026-12-11T08:57:31.476Z",
+  "_by": "gokul"
  }
 }
