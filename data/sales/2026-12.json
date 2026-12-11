@@ -2441,5 +2441,31 @@
   "amt": 400,
   "_at": "2026-12-10T13:08:58.707Z",
   "_by": "gokul"
+ },
+ "2026-12-11|mxinzadiynmz": {
+  "id": "mxinzadiynmz",
+  "date": "2026-12-11",
+  "buyer": "",
+  "pay": "GPay",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 1,
+  "damage": 8,
+  "empty": 0,
+  "ep": 5,
+  "amt": 770,
+  "_at": "2026-12-11T07:28:28.208Z",
+  "_by": "gokul"
  }
 }
