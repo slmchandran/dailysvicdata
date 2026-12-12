@@ -2675,5 +2675,31 @@
   "amt": 330,
   "_at": "2026-12-12T09:36:45.103Z",
   "_by": "admin"
+ },
+ "2026-12-12|mxk8ignoaa1h": {
+  "id": "mxk8ignoaa1h",
+  "date": "2026-12-12",
+  "buyer": "",
+  "pay": "GPay",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 3,
+  "empty": 0,
+  "ep": 5,
+  "amt": 240,
+  "_at": "2026-12-12T09:50:55.252Z",
+  "_by": "admin"
  }
 }
