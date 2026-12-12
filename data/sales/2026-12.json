@@ -2649,5 +2649,31 @@
   "amt": 400,
   "_at": "2026-12-12T09:36:35.259Z",
   "_by": "admin"
+ },
+ "2026-12-12|mxk806n6bfdo": {
+  "id": "mxk806n6bfdo",
+  "date": "2026-12-12",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 170,
+   "doubles": 190,
+   "small": 110,
+   "dirty": 130,
+   "damage": 80,
+   "empty": 5,
+   "_at": "2026-12-05T10:13:08.159Z",
+   "_by": "gokul"
+  },
+  "good": 1,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 2,
+  "empty": 0,
+  "ep": 5,
+  "amt": 330,
+  "_at": "2026-12-12T09:36:45.103Z",
+  "_by": "admin"
  }
 }
