@@ -754,5 +754,19 @@
   "damage": 0,
   "_at": "2026-12-12T12:22:26.629Z",
   "_by": "admin"
+ },
+ "2026-12-12|Layer 2|mxkdy2wc2zw6": {
+  "id": "mxkdy2wc2zw6",
+  "date": "2026-12-12",
+  "layer": "Layer 2",
+  "name": "OhmSakthi EC",
+  "vl": "TATA ACE BATTERY",
+  "vn": "",
+  "good": 250,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "_at": "2026-12-12T12:22:55.788Z",
+  "_by": "admin"
  }
 }
