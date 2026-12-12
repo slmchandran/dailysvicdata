@@ -432,8 +432,8 @@
     "sf": 41.2,
     "dorb": 20,
     "fish": 43.5,
-    "ddgs": 45.7,
-    "soya": 67.5,
+    "ddgs": 46.74,
+    "soya": 68.75,
     "rseed": 35.35,
     "gn": 49,
     "maize": 31,
@@ -550,7 +550,120 @@
     "Grower": "dev",
     "Chick": "dev"
    },
-   "_at": "2026-12-10T05:30:20.921Z",
+   "items": {
+    "mat": [
+     {
+      "k": "sf",
+      "n": "SF/Concentrate",
+      "p": 38
+     },
+     {
+      "k": "dorb",
+      "n": "DORB",
+      "p": 20
+     },
+     {
+      "k": "fish",
+      "n": "FISH MEAL",
+      "p": 43.5
+     },
+     {
+      "k": "ddgs",
+      "n": "DDGS",
+      "p": 40
+     },
+     {
+      "k": "soya",
+      "n": "SOYA",
+      "p": 68.8
+     },
+     {
+      "k": "rseed",
+      "n": "RSEED",
+      "p": 35.35
+     },
+     {
+      "k": "gn",
+      "n": "GN",
+      "p": 49
+     },
+     {
+      "k": "maize",
+      "n": "Maize",
+      "p": 29.77
+     },
+     {
+      "k": "rice",
+      "n": "Broken rice",
+      "p": 27.5
+     },
+     {
+      "k": "stone",
+      "n": "Stone",
+      "p": 5.5
+     },
+     {
+      "k": "calc",
+      "n": "Calcite Powder",
+      "p": 5.3
+     },
+     {
+      "k": "salt",
+      "n": "SALT",
+      "p": 6
+     },
+     {
+      "k": "sbc",
+      "n": "SBC",
+      "p": 0
+     },
+     {
+      "k": "dcp",
+      "n": "DCP",
+      "p": 82
+     }
+    ],
+    "add": [
+     {
+      "k": "lg",
+      "n": "KEPREX LG",
+      "p": 180,
+      "flat": 0
+     },
+     {
+      "k": "gl",
+      "n": "KEPREX GL",
+      "p": 141.12,
+      "flat": 0
+     },
+     {
+      "k": "enz",
+      "n": "ENZIME (ECONASE QB Layer)",
+      "p": 730,
+      "flat": 0
+     },
+     {
+      "k": "dlm",
+      "n": "DLM",
+      "p": 258,
+      "flat": 0
+     },
+     {
+      "k": "lys",
+      "n": "LYSINE",
+      "p": 160,
+      "flat": 0
+     },
+     {
+      "k": "salc",
+      "n": "SALCURB",
+      "p": 145,
+      "flat": 1
+     }
+    ]
+   },
+   "gone": {},
+   "_at": "2026-12-12T14:39:50.369Z",
    "_by": "admin"
   },
   "h20261130053231196": {
