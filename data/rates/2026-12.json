@@ -84,10 +84,10 @@
  },
  "2026-12-12": {
   "date": "2026-12-12",
-  "nepa": 5.35,
+  "nepa": 5.45,
   "nepaSrc": "auto",
   "_at": "2026-12-12T03:37:41.170Z",
-  "_by": "admin",
+  "_by": "auto-rates",
   "nkl": 5.45,
   "nklSrc": "auto"
  }
