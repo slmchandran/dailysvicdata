@@ -207,5 +207,22 @@
   "to": "",
   "_at": "2026-12-11T06:50:09.325Z",
   "_by": "admin"
+ },
+ "2026-12-12|mxkhobl81y3o": {
+  "id": "mxkhobl81y3o",
+  "date": "2026-12-12",
+  "number": "TN52  F 2088",
+  "dir": "in",
+  "items": [
+   {
+    "material": "RSEED",
+    "weight": 33025
+   }
+  ],
+  "material": "RSEED",
+  "weight": 33025,
+  "to": "",
+  "_at": "2026-12-12T14:23:52.957Z",
+  "_by": "admin"
  }
 }
