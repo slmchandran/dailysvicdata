@@ -147,10 +147,16 @@
   "date": "2026-12-10",
   "number": "TN 52 AC4533",
   "dir": "in",
+  "items": [
+   {
+    "material": "DDGS",
+    "weight": 35000
+   }
+  ],
   "material": "DDGS",
   "weight": 35000,
   "to": "",
-  "_at": "2026-12-10T02:47:34.279Z",
+  "_at": "2026-12-12T14:25:19.021Z",
   "_by": "admin"
  },
  "2026-12-10|mxgygvpjrv4l": {
