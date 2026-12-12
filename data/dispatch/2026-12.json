@@ -763,10 +763,10 @@
   "vl": "TATA ACE BATTERY",
   "vn": "",
   "good": 250,
-  "small": 0,
-  "dirty": 0,
+  "small": 5,
+  "dirty": 1,
   "damage": 0,
-  "_at": "2026-12-12T12:22:55.788Z",
+  "_at": "2026-12-12T13:44:21.872Z",
   "_by": "admin"
  }
 }
