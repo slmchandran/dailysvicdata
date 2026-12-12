@@ -2693,13 +2693,13 @@
   },
   "good": 0,
   "doubles": 0,
-  "small": 0,
+  "small": 1,
   "dirty": 0,
   "damage": 3,
   "empty": 0,
   "ep": 5,
-  "amt": 240,
-  "_at": "2026-12-12T09:50:55.252Z",
+  "amt": 350,
+  "_at": "2026-12-12T09:54:50.070Z",
   "_by": "admin"
  },
  "2026-12-12|mxk8inqgbpaa": {
