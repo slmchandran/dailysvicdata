@@ -740,5 +740,19 @@
   "damage": 0,
   "_at": "2026-12-12T11:21:34.236Z",
   "_by": "admin"
+ },
+ "2026-12-12|Layer 4|mxkdxgeco0cl": {
+  "id": "mxkdxgeco0cl",
+  "date": "2026-12-12",
+  "layer": "Layer 4",
+  "name": "VSTP",
+  "vl": "",
+  "vn": "",
+  "good": 1600,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "_at": "2026-12-12T12:22:26.629Z",
+  "_by": "admin"
  }
 }
