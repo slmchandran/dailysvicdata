@@ -247,5 +247,22 @@
   "to": "",
   "_at": "2026-12-13T05:32:53.328Z",
   "_by": "gokul"
+ },
+ "2026-12-13|mxm1vs09wz0f": {
+  "id": "mxm1vs09wz0f",
+  "date": "2026-12-13",
+  "number": "TN93B4856",
+  "dir": "out",
+  "items": [
+   {
+    "material": "DDGS",
+    "weight": 7720
+   }
+  ],
+  "material": "DDGS",
+  "weight": 7720,
+  "to": "Shanmuga PF - Navasakthi",
+  "_at": "2026-12-13T16:22:40.072Z",
+  "_by": "admin"
  }
 }
