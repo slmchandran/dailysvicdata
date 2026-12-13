@@ -230,5 +230,22 @@
   "to": "",
   "_at": "2026-12-12T14:23:52.957Z",
   "_by": "admin"
+ },
+ "2026-12-13|mxlep91zdldh": {
+  "id": "mxlep91zdldh",
+  "date": "2026-12-13",
+  "number": "TN30T1352",
+  "dir": "in",
+  "items": [
+   {
+    "material": "MAIZE",
+    "weight": 11000
+   }
+  ],
+  "material": "MAIZE",
+  "weight": 11000,
+  "to": "",
+  "_at": "2026-12-13T05:32:49.108Z",
+  "_by": "gokul"
  }
 }
