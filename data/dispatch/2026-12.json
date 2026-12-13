@@ -782,5 +782,19 @@
   "damage": 0.5,
   "_at": "2026-12-13T03:53:39.535Z",
   "_by": "gokul"
+ },
+ "2026-12-13|Layer 2|mxlck90jy1pr": {
+  "id": "mxlck90jy1pr",
+  "date": "2026-12-13",
+  "layer": "Layer 2",
+  "name": "Vengatesh vara",
+  "vl": "TN28AC7430",
+  "vn": "TN28AC7430",
+  "good": 300,
+  "small": 3,
+  "dirty": 2,
+  "damage": 1,
+  "_at": "2026-12-13T04:31:57.091Z",
+  "_by": "gokul"
  }
 }
