@@ -838,5 +838,15 @@
   "size": "Big size",
   "_at": "2026-12-14T16:57:26.768Z",
   "_by": "admin"
+ },
+ "2026-12-14|Grower": {
+  "date": "2026-12-14",
+  "layer": "Grower",
+  "ins": true,
+  "es": 9,
+  "ne": 3,
+  "size": "Big size",
+  "_at": "2026-12-14T16:57:26.794Z",
+  "_by": "admin"
  }
 }
