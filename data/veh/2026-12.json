@@ -281,5 +281,22 @@
   "to": "",
   "_at": "2026-12-14T14:54:40.877Z",
   "_by": "admin"
+ },
+ "2026-12-14|mxne8z62azxp": {
+  "id": "mxne8z62azxp",
+  "date": "2026-12-14",
+  "number": "TN77J6381",
+  "dir": "in",
+  "items": [
+   {
+    "material": "BRICE",
+    "weight": 20880
+   }
+  ],
+  "material": "BRICE",
+  "weight": 20880,
+  "to": "",
+  "_at": "2026-12-14T14:55:11.178Z",
+  "_by": "admin"
  }
 }
