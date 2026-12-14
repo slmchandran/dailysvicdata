@@ -828,5 +828,15 @@
   "size": "Big size",
   "_at": "2026-12-14T14:47:39.630Z",
   "_by": "admin"
+ },
+ "2026-12-14|Layer 2": {
+  "date": "2026-12-14",
+  "layer": "Layer 2",
+  "ins": true,
+  "es": 390,
+  "ne": 416,
+  "size": "Big size",
+  "_at": "2026-12-14T14:47:39.638Z",
+  "_by": "admin"
  }
 }
