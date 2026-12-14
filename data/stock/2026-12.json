@@ -768,5 +768,15 @@
   "size": "Big size",
   "_at": "2026-12-14T02:39:34.421Z",
   "_by": "admin"
+ },
+ "2026-12-12|Layer 6": {
+  "date": "2026-12-12",
+  "layer": "Layer 6",
+  "ins": true,
+  "es": 0,
+  "ne": 0,
+  "size": "Big size",
+  "_at": "2026-12-14T02:39:34.426Z",
+  "_by": "admin"
  }
 }
