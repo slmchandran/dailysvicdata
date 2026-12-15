@@ -315,5 +315,26 @@
   "to": "BD Poultry Farm",
   "_at": "2026-12-14T14:55:45.494Z",
   "_by": "admin"
+ },
+ "2026-12-15|mxoncsbrece4": {
+  "id": "mxoncsbrece4",
+  "date": "2026-12-15",
+  "number": "TN93B4856",
+  "dir": "out",
+  "items": [
+   {
+    "material": "RSEED",
+    "weight": 4230
+   },
+   {
+    "material": "DDGS",
+    "weight": 4260
+   }
+  ],
+  "material": "RSEED + DDGS",
+  "weight": 8490,
+  "to": "LRS Poultry Farm, Vazhapadi",
+  "_at": "2026-12-15T11:58:48.688Z",
+  "_by": "admin"
  }
 }
