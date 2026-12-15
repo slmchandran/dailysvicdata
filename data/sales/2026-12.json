@@ -2883,5 +2883,30 @@
   "amt": 790,
   "_at": "2026-12-14T14:51:25.196Z",
   "_by": "admin"
+ },
+ "2026-12-15|mxoffjlapv1k": {
+  "id": "mxoffjlapv1k",
+  "date": "2026-12-15",
+  "book": "b1",
+  "buyer": "Gowsalya",
+  "pay": "Cash",
+  "p": {
+   "good": 180,
+   "doubles": 200,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 1,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 180,
+  "_at": "2026-12-15T08:15:44.075Z",
+  "_by": "gokul"
  }
 }
