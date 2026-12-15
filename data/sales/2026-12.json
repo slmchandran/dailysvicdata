@@ -3008,5 +3008,30 @@
   "amt": 440,
   "_at": "2026-12-15T08:35:10.853Z",
   "_by": "gokul"
+ },
+ "2026-12-15|mxog58lpf37a": {
+  "id": "mxog58lpf37a",
+  "date": "2026-12-15",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 180,
+   "doubles": 200,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 6,
+  "dirty": 0,
+  "damage": 5,
+  "empty": 0,
+  "ep": 5,
+  "amt": 1120,
+  "_at": "2026-12-15T08:36:13.623Z",
+  "_by": "gokul"
  }
 }
