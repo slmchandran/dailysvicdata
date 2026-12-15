@@ -866,5 +866,19 @@
   "damage": 0,
   "_at": "2026-12-14T13:59:53.051Z",
   "_by": "admin"
+ },
+ "2026-12-15|Layer 1|mxohoeoh5ktf": {
+  "id": "mxohoeoh5ktf",
+  "date": "2026-12-15",
+  "layer": "Layer 1",
+  "name": "Venkateswara EC",
+  "vl": "Bada Dhosth",
+  "vn": "",
+  "good": 630,
+  "small": 2.5,
+  "dirty": 2.5,
+  "damage": 2.5,
+  "_at": "2026-12-15T09:18:27.665Z",
+  "_by": "gokul"
  }
 }
