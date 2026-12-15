@@ -336,5 +336,22 @@
   "to": "LRS Poultry Farm, Vazhapadi",
   "_at": "2026-12-15T11:58:48.688Z",
   "_by": "admin"
+ },
+ "2026-12-15|mxooz7okoo7z": {
+  "id": "mxooz7okoo7z",
+  "date": "2026-12-15",
+  "number": "TN93B4856",
+  "dir": "in",
+  "items": [
+   {
+    "material": "CALCITE",
+    "weight": 2000
+   }
+  ],
+  "material": "CALCITE",
+  "weight": 2000,
+  "to": "",
+  "_at": "2026-12-15T12:43:12.884Z",
+  "_by": "admin"
  }
 }
