@@ -922,5 +922,19 @@
   "damage": 6.5,
   "_at": "2026-12-15T09:19:35.671Z",
   "_by": "gokul"
+ },
+ "2026-12-16|Layer 1|mxpk3yoav5v1": {
+  "id": "mxpk3yoav5v1",
+  "date": "2026-12-16",
+  "layer": "Layer 1",
+  "name": "Ganapathy Egg Center",
+  "vl": "OEC TATA ACE",
+  "vn": "",
+  "good": 50,
+  "small": 20,
+  "dirty": 10,
+  "damage": 0,
+  "_at": "2026-12-16T03:14:18.827Z",
+  "_by": "admin"
  }
 }
