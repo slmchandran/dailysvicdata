@@ -1015,10 +1015,10 @@
   "vl": "Bada Dhosth",
   "vn": "",
   "good": 420,
-  "small": 0,
-  "dirty": 0,
-  "damage": 0,
-  "_at": "2026-12-16T09:09:58.190Z",
+  "small": 1,
+  "dirty": 1,
+  "damage": 1,
+  "_at": "2026-12-16T11:30:28.841Z",
   "_by": "gokul"
  },
  "2026-12-16|Layer 3|mxpwthe8ie8l": {
