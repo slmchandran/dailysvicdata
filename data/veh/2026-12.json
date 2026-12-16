@@ -353,5 +353,22 @@
   "to": "",
   "_at": "2026-12-15T12:43:12.884Z",
   "_by": "admin"
+ },
+ "2026-12-16|mxq4x84cdmph": {
+  "id": "mxq4x84cdmph",
+  "date": "2026-12-16",
+  "number": "TN67AA8160",
+  "dir": "in",
+  "items": [
+   {
+    "material": "MAIZE",
+    "weight": 7000
+   }
+  ],
+  "material": "MAIZE",
+  "weight": 7000,
+  "to": "",
+  "_at": "2026-12-16T12:57:27.727Z",
+  "_by": "gokul"
  }
 }
