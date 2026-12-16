@@ -958,5 +958,15 @@
   "size": "Big size",
   "_at": "2026-12-16T11:14:56.638Z",
   "_by": "gokul"
+ },
+ "2026-12-16|Grower": {
+  "date": "2026-12-16",
+  "layer": "Grower",
+  "ins": true,
+  "es": 12,
+  "ne": 12,
+  "size": "Small",
+  "_at": "2026-12-16T12:05:39.970Z",
+  "_by": "gokul"
  }
 }
