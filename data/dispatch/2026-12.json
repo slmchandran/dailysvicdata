@@ -992,5 +992,19 @@
   "damage": 4,
   "_at": "2026-12-16T09:09:35.765Z",
   "_by": "gokul"
+ },
+ "2026-12-16|Layer 1|mxpwt63kq86g": {
+  "id": "mxpwt63kq86g",
+  "date": "2026-12-16",
+  "layer": "Layer 1",
+  "name": "Venkateswara EC",
+  "vl": "Bada Dhosth",
+  "vn": "",
+  "good": 610,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "_at": "2026-12-16T09:09:50.240Z",
+  "_by": "gokul"
  }
 }
