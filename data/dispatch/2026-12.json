@@ -936,5 +936,19 @@
   "damage": 0,
   "_at": "2026-12-16T03:14:18.827Z",
   "_by": "admin"
+ },
+ "2026-12-16|Layer 3|mxpnv5hgh0og": {
+  "id": "mxpnv5hgh0og",
+  "date": "2026-12-16",
+  "layer": "Layer 3",
+  "name": "Vengatesh vara",
+  "vl": "TN28AC7430",
+  "vn": "TN28AC7430",
+  "good": 500,
+  "small": 4,
+  "dirty": 1,
+  "damage": 1.5,
+  "_at": "2026-12-16T04:59:26.212Z",
+  "_by": "gokul"
  }
 }
