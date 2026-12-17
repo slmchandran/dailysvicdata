@@ -1048,5 +1048,19 @@
   "damage": 3,
   "_at": "2026-12-17T12:00:46.251Z",
   "_by": "gokul"
+ },
+ "2026-12-17|Layer 6|mxrij8q732m6": {
+  "id": "mxrij8q732m6",
+  "date": "2026-12-17",
+  "layer": "Layer 6",
+  "name": "OhmSakthi EC",
+  "vl": "TATA ACE BATTERY",
+  "vn": "",
+  "good": 300,
+  "small": 1,
+  "dirty": 1,
+  "damage": 1,
+  "_at": "2026-12-17T12:05:44.815Z",
+  "_by": "gokul"
  }
 }
