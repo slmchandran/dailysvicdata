@@ -1062,5 +1062,19 @@
   "damage": 1,
   "_at": "2026-12-17T12:05:44.815Z",
   "_by": "gokul"
+ },
+ "2026-12-18|Layer 1|mxspozsb60wz": {
+  "id": "mxspozsb60wz",
+  "date": "2026-12-18",
+  "layer": "Layer 1",
+  "name": "MALLI MART",
+  "vl": "TATA 709",
+  "vn": "TN93B4856",
+  "good": 1040,
+  "small": 0,
+  "dirty": 5,
+  "damage": 2,
+  "_at": "2026-12-18T08:13:56.651Z",
+  "_by": "gokul"
  }
 }
