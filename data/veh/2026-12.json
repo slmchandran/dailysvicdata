@@ -425,5 +425,22 @@
   "to": "",
   "_at": "2026-12-18T10:10:33.051Z",
   "_by": "gokul"
+ },
+ "2026-12-18|mxstv83didwt": {
+  "id": "mxstv83didwt",
+  "date": "2026-12-18",
+  "number": "TN93B4856",
+  "dir": "in",
+  "items": [
+   {
+    "material": "MAIZE",
+    "weight": 6000
+   }
+  ],
+  "material": "MAIZE",
+  "weight": 6000,
+  "to": "",
+  "_at": "2026-12-18T10:10:57.999Z",
+  "_by": "gokul"
  }
 }
