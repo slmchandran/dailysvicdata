@@ -4112,5 +4112,30 @@
   "amt": 400,
   "_at": "2026-12-18T09:36:32.578Z",
   "_by": "gokul"
+ },
+ "2026-12-18|mxssrh6otltc": {
+  "id": "mxssrh6otltc",
+  "date": "2026-12-18",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 180,
+   "doubles": 200,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 1,
+  "damage": 6,
+  "empty": 0,
+  "ep": 5,
+  "amt": 620,
+  "_at": "2026-12-18T09:40:02.179Z",
+  "_by": "gokul"
  }
 }
