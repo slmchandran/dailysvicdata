@@ -3837,5 +3837,30 @@
   "bal": 3750,
   "_at": "2026-12-17T13:06:11.595Z",
   "_by": "gokul"
+ },
+ "2026-12-18|mxspjdvllmvx": {
+  "id": "mxspjdvllmvx",
+  "date": "2026-12-18",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 180,
+   "doubles": 200,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 2,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 2,
+  "empty": 0,
+  "ep": 5,
+  "amt": 520,
+  "_at": "2026-12-18T08:11:22.599Z",
+  "_by": "gokul"
  }
 }
