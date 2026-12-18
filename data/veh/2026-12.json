@@ -408,5 +408,22 @@
   "to": "",
   "_at": "2026-12-17T13:24:48.611Z",
   "_by": "admin"
+ },
+ "2026-12-17|mxstufa06646": {
+  "id": "mxstufa06646",
+  "date": "2026-12-17",
+  "number": "TN93B4856",
+  "dir": "in",
+  "items": [
+   {
+    "material": "MAIZE",
+    "weight": 8600
+   }
+  ],
+  "material": "MAIZE",
+  "weight": 8600,
+  "to": "",
+  "_at": "2026-12-18T10:10:33.051Z",
+  "_by": "gokul"
  }
 }
