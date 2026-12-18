@@ -3962,5 +3962,30 @@
   "amt": 280,
   "_at": "2026-12-18T08:32:36.238Z",
   "_by": "gokul"
+ },
+ "2026-12-18|mxsrq3yg8aup": {
+  "id": "mxsrq3yg8aup",
+  "date": "2026-12-18",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 180,
+   "doubles": 200,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 2,
+  "damage": 1,
+  "empty": 0,
+  "ep": 5,
+  "amt": 360,
+  "_at": "2026-12-18T09:10:54.185Z",
+  "_by": "gokul"
  }
 }
