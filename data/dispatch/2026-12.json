@@ -1104,5 +1104,19 @@
   "damage": 0.5,
   "_at": "2026-12-18T10:47:08.540Z",
   "_by": "gokul"
+ },
+ "2026-12-19|Layer 6|mxudu7wi775s": {
+  "id": "mxudu7wi775s",
+  "date": "2026-12-19",
+  "layer": "Layer 6",
+  "name": "OhmSakthi EC",
+  "vl": "TATA ACE BATTERY",
+  "vn": "",
+  "good": 250,
+  "small": 2,
+  "dirty": 2.5,
+  "damage": 1,
+  "_at": "2026-12-19T12:17:37.411Z",
+  "_by": "gokul"
  }
 }
