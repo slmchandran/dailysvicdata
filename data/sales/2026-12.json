@@ -4495,5 +4495,30 @@
   "amt": 1120,
   "_at": "2026-12-20T08:32:40.801Z",
   "_by": "gokul"
+ },
+ "2026-12-20|mxvl8vngk6xn": {
+  "id": "mxvl8vngk6xn",
+  "date": "2026-12-20",
+  "book": "b1",
+  "buyer": "",
+  "pay": "GPay",
+  "p": {
+   "good": 180,
+   "doubles": 200,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 7,
+  "empty": 0,
+  "ep": 5,
+  "amt": 560,
+  "_at": "2026-12-20T08:32:48.520Z",
+  "_by": "gokul"
  }
 }
