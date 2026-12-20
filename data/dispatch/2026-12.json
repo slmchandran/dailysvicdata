@@ -1160,5 +1160,19 @@
   "damage": 1,
   "_at": "2026-12-20T06:04:36.174Z",
   "_by": "gokul"
+ },
+ "2026-12-20|Layer 1|mxvtrtvfasb9": {
+  "id": "mxvtrtvfasb9",
+  "date": "2026-12-20",
+  "layer": "Layer 1",
+  "name": "Venkateswara EC",
+  "vl": "Bada Dhosth",
+  "vn": "",
+  "good": 300,
+  "small": 0,
+  "dirty": 0,
+  "damage": 1,
+  "_at": "2026-12-20T12:31:25.947Z",
+  "_by": "gokul"
  }
 }
