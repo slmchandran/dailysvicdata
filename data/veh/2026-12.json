@@ -442,5 +442,22 @@
   "to": "",
   "_at": "2026-12-18T10:11:02.681Z",
   "_by": "gokul"
+ },
+ "2026-12-20|mxvv5hec6rri": {
+  "id": "mxvv5hec6rri",
+  "date": "2026-12-20",
+  "number": "TN11Z8582",
+  "dir": "in",
+  "items": [
+   {
+    "material": "DORB",
+    "weight": 11500
+   }
+  ],
+  "material": "DORB",
+  "weight": 11500,
+  "to": "",
+  "_at": "2026-12-20T13:11:39.730Z",
+  "_by": "gokul"
  }
 }
