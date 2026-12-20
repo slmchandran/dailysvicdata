@@ -4545,5 +4545,30 @@
   "amt": 400,
   "_at": "2026-12-20T08:32:52.550Z",
   "_by": "gokul"
+ },
+ "2026-12-20|mxvl98h80jcs": {
+  "id": "mxvl98h80jcs",
+  "date": "2026-12-20",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 180,
+   "doubles": 200,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 2,
+  "empty": 0,
+  "ep": 5,
+  "amt": 160,
+  "_at": "2026-12-20T08:33:06.656Z",
+  "_by": "gokul"
  }
 }
