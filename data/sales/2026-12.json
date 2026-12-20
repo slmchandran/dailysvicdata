@@ -4420,5 +4420,30 @@
   "bal": 5050,
   "_at": "2026-12-19T13:51:34.789Z",
   "_by": "gokul"
+ },
+ "2026-12-20|mxvg3bl7rtt1": {
+  "id": "mxvg3bl7rtt1",
+  "date": "2026-12-20",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 180,
+   "doubles": 200,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 2,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 360,
+  "_at": "2026-12-20T06:08:33.428Z",
+  "_by": "gokul"
  }
 }
