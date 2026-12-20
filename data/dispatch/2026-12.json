@@ -1132,5 +1132,19 @@
   "damage": 1.5,
   "_at": "2026-12-19T12:22:09.318Z",
   "_by": "gokul"
+ },
+ "2026-12-20|Layer 5|mxvfwt4mj105": {
+  "id": "mxvfwt4mj105",
+  "date": "2026-12-20",
+  "layer": "Layer 5",
+  "name": "Venkateswara EC",
+  "vl": "Pickup",
+  "vn": "TN32AT6567",
+  "good": 910,
+  "small": 1,
+  "dirty": 5,
+  "damage": 7,
+  "_at": "2026-12-20T06:03:23.638Z",
+  "_by": "gokul"
  }
 }
