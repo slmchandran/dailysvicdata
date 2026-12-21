@@ -4874,5 +4874,30 @@
   "amt": 560,
   "_at": "2026-12-21T10:11:47.251Z",
   "_by": "gokul"
+ },
+ "2026-12-20|mxx4p96fjvhz": {
+  "id": "mxx4p96fjvhz",
+  "date": "2026-12-20",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 190,
+   "doubles": 210,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 4,
+  "empty": 0,
+  "ep": 5,
+  "amt": 320,
+  "_at": "2026-12-21T10:25:14.877Z",
+  "_by": "admin"
  }
 }
