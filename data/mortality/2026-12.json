@@ -1059,8 +1059,8 @@
   "shed": "Grower",
   "date": "2026-12-22",
   "batch": "21",
-  "mortality": 0,
-  "_at": "2026-12-22T15:59:29.705Z",
-  "_by": "admin"
+  "mortality": 2,
+  "_at": "2026-12-22T13:40:59.577Z",
+  "_by": "gokul"
  }
 }
