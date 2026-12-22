@@ -1281,10 +1281,10 @@
   "vl": "Bada Dhosth",
   "vn": "",
   "good": 630,
-  "small": 0,
-  "dirty": 0,
-  "damage": 0,
-  "_at": "2026-12-22T08:14:51.546Z",
+  "small": 3,
+  "dirty": 5.5,
+  "damage": 5.5,
+  "_at": "2026-12-22T11:53:09.500Z",
   "_by": "gokul"
  },
  "2026-12-22|Layer 5|mxyfhnv4ck39": {
