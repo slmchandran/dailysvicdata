@@ -5049,5 +5049,30 @@
   "amt": 160,
   "_at": "2026-12-22T08:31:36.674Z",
   "_by": "gokul"
+ },
+ "2026-12-22|mxyg5a50h0cn": {
+  "id": "mxyg5a50h0cn",
+  "date": "2026-12-22",
+  "book": "b1",
+  "buyer": "Latha",
+  "pay": "Cash",
+  "p": {
+   "good": 190,
+   "doubles": 210,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 2,
+  "empty": 0,
+  "ep": 5,
+  "amt": 160,
+  "_at": "2026-12-22T08:33:22.884Z",
+  "_by": "gokul"
  }
 }
