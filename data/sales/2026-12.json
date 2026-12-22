@@ -5124,5 +5124,30 @@
   "amt": 780,
   "_at": "2026-12-22T09:18:43.727Z",
   "_by": "gokul"
+ },
+ "2026-12-22|mxyhssuwxlsy": {
+  "id": "mxyhssuwxlsy",
+  "date": "2026-12-22",
+  "book": "b1",
+  "buyer": "",
+  "pay": "GPay",
+  "p": {
+   "good": 190,
+   "doubles": 210,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 2,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 8,
+  "empty": 0,
+  "ep": 5,
+  "amt": 1020,
+  "_at": "2026-12-22T09:19:41.075Z",
+  "_by": "gokul"
  }
 }
