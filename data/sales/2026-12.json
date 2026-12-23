@@ -5640,15 +5640,15 @@
    "empty": 5
   },
   "good": 0,
-  "doubles": 0,
+  "doubles": 3,
   "small": 0,
   "dirty": 0,
   "damage": 2,
   "empty": 0,
   "ep": 5,
-  "amt": 160,
-  "_at": "2026-12-23T10:34:48.584Z",
-  "_by": "gokul"
+  "amt": 790,
+  "_at": "2026-12-23T11:17:33.580Z",
+  "_by": "admin"
  },
  "2026-12-23|my01fzsj0dve": {
   "id": "my01fzsj0dve",
