@@ -1314,5 +1314,19 @@
   "damage": 0,
   "_at": "2026-12-23T03:25:26.915Z",
   "_by": "admin"
+ },
+ "2026-12-23|Layer 5|my01t4wupdzr": {
+  "id": "my01t4wupdzr",
+  "date": "2026-12-23",
+  "layer": "Layer 5",
+  "name": "Venkateswara EC",
+  "vl": "Bada Dhosth",
+  "vn": "",
+  "good": 420,
+  "small": 3.5,
+  "dirty": 3.5,
+  "damage": 4,
+  "_at": "2026-12-23T11:27:28.542Z",
+  "_by": "gokul"
  }
 }
