@@ -5774,5 +5774,30 @@
   "amt": 240,
   "_at": "2026-12-24T08:59:35.496Z",
   "_by": "admin"
+ },
+ "2026-12-24|my1g69v6rgie": {
+  "id": "my1g69v6rgie",
+  "date": "2026-12-24",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 190,
+   "doubles": 210,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 7,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 1330,
+  "_at": "2026-12-24T10:57:28.996Z",
+  "_by": "admin"
  }
 }
