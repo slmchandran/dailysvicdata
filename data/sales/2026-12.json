@@ -5742,12 +5742,12 @@
   "good": 0,
   "doubles": 0,
   "small": 3,
-  "dirty": 3,
-  "damage": 0,
+  "dirty": 4,
+  "damage": 2,
   "empty": 0,
   "ep": 5,
-  "amt": 780,
-  "_at": "2026-12-24T08:58:16.911Z",
+  "amt": 1080,
+  "_at": "2026-12-24T09:06:03.312Z",
   "_by": "admin"
  },
  "2026-12-24|my1bxiimxagx": {
