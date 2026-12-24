@@ -5749,5 +5749,30 @@
   "amt": 780,
   "_at": "2026-12-24T08:58:16.911Z",
   "_by": "admin"
+ },
+ "2026-12-24|my1bxiimxagx": {
+  "id": "my1bxiimxagx",
+  "date": "2026-12-24",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 190,
+   "doubles": 210,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 5,
+  "empty": 0,
+  "ep": 5,
+  "amt": 400,
+  "_at": "2026-12-24T08:58:38.153Z",
+  "_by": "admin"
  }
 }
