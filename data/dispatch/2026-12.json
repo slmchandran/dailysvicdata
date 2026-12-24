@@ -1384,5 +1384,19 @@
   "damage": 0,
   "_at": "2026-12-24T09:10:47.389Z",
   "_by": "admin"
+ },
+ "2026-12-24|Layer 1|my1hpoykowq8": {
+  "id": "my1hpoykowq8",
+  "date": "2026-12-24",
+  "layer": "Layer 1",
+  "name": "OhmSakthi EC",
+  "vl": "TATA ACE",
+  "vn": "",
+  "good": 150,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "_at": "2026-12-24T11:40:27.932Z",
+  "_by": "admin"
  }
 }
