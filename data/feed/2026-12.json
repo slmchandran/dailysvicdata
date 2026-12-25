@@ -1322,5 +1322,60 @@
   ],
   "_at": "2026-12-24T09:27:28.589Z",
   "_by": "admin"
+ },
+ "2026-12-25": {
+  "date": "2026-12-25",
+  "rows": [
+   {
+    "name": "Layer 1",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 2",
+    "tons": "4",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 3",
+    "tons": "4",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 4",
+    "tons": "4",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 5",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Layer 6",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Grower",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   },
+   {
+    "name": "Chick",
+    "tons": "",
+    "med": "",
+    "bal": ""
+   }
+  ],
+  "_at": "2026-12-25T04:11:22.411Z",
+  "_by": "admin"
  }
 }
