@@ -5799,5 +5799,30 @@
   "amt": 1330,
   "_at": "2026-12-24T10:57:28.996Z",
   "_by": "admin"
+ },
+ "2026-12-25|my2q3gx2jrkc": {
+  "id": "my2q3gx2jrkc",
+  "date": "2026-12-25",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 190,
+   "doubles": 210,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 10,
+  "empty": 0,
+  "ep": 5,
+  "amt": 800,
+  "_at": "2026-12-25T08:23:00.391Z",
+  "_by": "gokul"
  }
 }
