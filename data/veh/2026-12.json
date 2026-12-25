@@ -476,5 +476,22 @@
   "to": "",
   "_at": "2026-12-25T04:38:08.092Z",
   "_by": "admin"
+ },
+ "2026-12-24|my2i2g39m8vx": {
+  "id": "my2i2g39m8vx",
+  "date": "2026-12-24",
+  "number": "MAIZE",
+  "dir": "in",
+  "items": [
+   {
+    "material": "MAIZE",
+    "weight": 10000
+   }
+  ],
+  "material": "MAIZE",
+  "weight": 10000,
+  "to": "",
+  "_at": "2026-12-25T04:38:18.391Z",
+  "_by": "admin"
  }
 }
