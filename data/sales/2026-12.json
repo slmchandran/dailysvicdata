@@ -6124,5 +6124,30 @@
   "amt": 160,
   "_at": "2026-12-25T10:11:56.295Z",
   "_by": "admin"
+ },
+ "2026-12-25|my2uoh33rq02": {
+  "id": "my2uoh33rq02",
+  "date": "2026-12-25",
+  "book": "b1",
+  "buyer": "",
+  "pay": "GPay",
+  "p": {
+   "good": 190,
+   "doubles": 210,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 1,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 210,
+  "_at": "2026-12-25T10:31:16.053Z",
+  "_by": "gokul"
  }
 }
