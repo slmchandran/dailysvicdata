@@ -1426,5 +1426,19 @@
   "damage": 0,
   "_at": "2026-12-25T04:16:28.116Z",
   "_by": "admin"
+ },
+ "2026-12-24|Layer 6|my2haoa8cnpw": {
+  "id": "my2haoa8cnpw",
+  "date": "2026-12-24",
+  "layer": "Layer 6",
+  "name": "OhmSakthi EC",
+  "vl": "TATA ACE",
+  "vn": "",
+  "good": 250,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "_at": "2026-12-25T04:16:33.392Z",
+  "_by": "admin"
  }
 }
