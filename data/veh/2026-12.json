@@ -476,22 +476,5 @@
   "to": "",
   "_at": "2026-12-25T04:36:23.092Z",
   "_by": "admin"
- },
- "2026-12-23|my2i07k7j3od": {
-  "id": "my2i07k7j3od",
-  "date": "2026-12-23",
-  "number": "MAIZE VANDI",
-  "dir": "in",
-  "items": [
-   {
-    "material": "MAIZE",
-    "weight": 10000
-   }
-  ],
-  "material": "MAIZE",
-  "weight": 10000,
-  "to": "",
-  "_at": "2026-12-25T04:36:56.142Z",
-  "_by": "admin"
  }
 }
