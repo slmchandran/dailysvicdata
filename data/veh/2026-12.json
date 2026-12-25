@@ -459,22 +459,5 @@
   "to": "",
   "_at": "2026-12-20T13:11:41.307Z",
   "_by": "gokul"
- },
- "2026-12-23|my2hz17l220g": {
-  "id": "my2hz17l220g",
-  "date": "2026-12-23",
-  "number": "TN28AF5351",
-  "dir": "in",
-  "items": [
-   {
-    "material": "SALT",
-    "weight": 18200
-   }
-  ],
-  "material": "SALT",
-  "weight": 18200,
-  "to": "",
-  "_at": "2026-12-25T04:36:23.092Z",
-  "_by": "admin"
  }
 }
