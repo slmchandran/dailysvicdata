@@ -1341,7 +1341,7 @@
    {
     "name": "Layer 3",
     "tons": "4",
-    "med": "Intamulin-2kg,Oxyzag-1kg",
+    "med": "Intamulin-2kg,Oxyzag-1kg,4ton",
     "bal": ""
    },
    {
@@ -1375,7 +1375,7 @@
     "bal": ""
    }
   ],
-  "_at": "2026-12-25T09:02:56.824Z",
+  "_at": "2026-12-25T09:03:30.845Z",
   "_by": "gokul"
  }
 }
