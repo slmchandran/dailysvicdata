@@ -6349,5 +6349,30 @@
   "amt": 1600,
   "_at": "2026-12-26T09:57:35.564Z",
   "_by": "gokul"
+ },
+ "2026-12-26|my48x50r9y5p": {
+  "id": "my48x50r9y5p",
+  "date": "2026-12-26",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 180,
+   "doubles": 200,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 0,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 5,
+  "empty": 0,
+  "ep": 5,
+  "amt": 400,
+  "_at": "2026-12-26T09:57:39.211Z",
+  "_by": "gokul"
  }
 }
