@@ -6214,15 +6214,15 @@
    "damage": 80,
    "empty": 5
   },
-  "good": 2,
+  "good": 1,
   "doubles": 0,
   "small": 0,
   "dirty": 0,
   "damage": 1,
   "empty": 0,
   "ep": 5,
-  "amt": 460,
-  "_at": "2026-12-26T07:34:58.241Z",
+  "amt": 270,
+  "_at": "2026-12-26T07:35:18.305Z",
   "_by": "admin"
  },
  "2026-12-26|my43tzudpmwy": {
