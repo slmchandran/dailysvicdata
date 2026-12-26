@@ -6224,5 +6224,30 @@
   "amt": 460,
   "_at": "2026-12-26T07:34:58.241Z",
   "_by": "admin"
+ },
+ "2026-12-26|my43tzudpmwy": {
+  "id": "my43tzudpmwy",
+  "date": "2026-12-26",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 190,
+   "doubles": 210,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 1,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 190,
+  "_at": "2026-12-26T07:35:16.961Z",
+  "_by": "admin"
  }
 }
