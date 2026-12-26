@@ -84,12 +84,12 @@
  "prices": {
   "current": {
    "good": 180,
-   "doubles": 210,
+   "doubles": 200,
    "small": 120,
    "dirty": 140,
    "damage": 80,
    "empty": 5,
-   "_at": "2026-12-26T09:56:53.300Z",
+   "_at": "2026-12-26T09:56:56.985Z",
    "_by": "gokul"
   },
   "qr": {
