@@ -6199,5 +6199,30 @@
   "amt": 980,
   "_at": "2026-12-25T10:31:46.548Z",
   "_by": "gokul"
+ },
+ "2026-12-26|my43thtlr1yl": {
+  "id": "my43thtlr1yl",
+  "date": "2026-12-26",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 190,
+   "doubles": 210,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 2,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 1,
+  "empty": 0,
+  "ep": 5,
+  "amt": 460,
+  "_at": "2026-12-26T07:34:58.241Z",
+  "_by": "admin"
  }
 }
