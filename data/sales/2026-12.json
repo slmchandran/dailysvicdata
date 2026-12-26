@@ -6274,5 +6274,30 @@
   "amt": 880,
   "_at": "2026-12-26T09:57:13.089Z",
   "_by": "gokul"
+ },
+ "2026-12-26|my48wn303sw9": {
+  "id": "my48wn303sw9",
+  "date": "2026-12-26",
+  "book": "b1",
+  "buyer": "",
+  "pay": "Cash",
+  "p": {
+   "good": 180,
+   "doubles": 200,
+   "small": 120,
+   "dirty": 140,
+   "damage": 80,
+   "empty": 5
+  },
+  "good": 2,
+  "doubles": 0,
+  "small": 0,
+  "dirty": 0,
+  "damage": 0,
+  "empty": 0,
+  "ep": 5,
+  "amt": 360,
+  "_at": "2026-12-26T09:57:18.899Z",
+  "_by": "gokul"
  }
 }
